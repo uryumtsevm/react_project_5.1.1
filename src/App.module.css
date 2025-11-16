@@ -1,0 +1,17 @@
+.app {
+	width: 500px;
+	margin: 50px auto;
+	border: 2px solid black;
+	border-radius: 10px;
+}
+
+.todo {
+	padding: 10px;
+	border-bottom: 2px solid black;
+}
+
+.checkbox {
+	width: 15px;
+	height: 15px;
+	margin: 10px;
+}
